@@ -1,0 +1,20 @@
+{
+  "name": "ui-rework",
+  "displayName": "UI Rework",
+  "version": "1.0.0",
+  "description": "Runs a clean-room full rework of an existing interface so the old design cannot anchor the new one",
+  "author": {
+    "name": "Agung Smaraputra",
+    "url": "https://github.com/Smaraputra"
+  },
+  "homepage": "https://github.com/Smaraputra/ui-rework",
+  "repository": "https://github.com/Smaraputra/ui-rework",
+  "license": "MIT",
+  "keywords": [
+    "redesign",
+    "ui-ux",
+    "clean-room",
+    "frontend",
+    "rework"
+  ]
+}
