@@ -1,7 +1,7 @@
 {
   "name": "ui-rework",
   "displayName": "UI Rework",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Runs a clean-room full rework of an existing interface so the old design cannot anchor the new one",
   "author": {
     "name": "Agung Smaraputra",
